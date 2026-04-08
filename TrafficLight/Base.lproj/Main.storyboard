@@ -41,11 +41,14 @@
                                 <rect key="frame" x="146.66666666666666" y="724" width="100" height="40"/>
                                 <color key="backgroundColor" systemColor="systemGray3Color"/>
                                 <constraints>
-                                    <constraint firstAttribute="width" constant="100" id="Aej-UH-OLF"/>
+                                    <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="100" id="Aej-UH-OLF"/>
                                     <constraint firstAttribute="height" constant="40" id="dIG-Y0-Xi0"/>
                                 </constraints>
                                 <state key="normal" title="Button"/>
-                                <buttonConfiguration key="configuration" style="plain" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="START"/>
+                                <connections>
+                                    <action selector="startButtonPressed" destination="BYZ-38-t0r" eventType="touchUpInside" id="idx-82-Lob"/>
+                                </connections>
                             </button>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
@@ -64,6 +67,12 @@
                             <constraint firstItem="M8W-Zu-b2b" firstAttribute="top" secondItem="eEz-Hq-26T" secondAttribute="bottom" constant="20" id="vlD-be-dSw"/>
                         </constraints>
                     </view>
+                    <connections>
+                        <outlet property="greenView" destination="M8W-Zu-b2b" id="ovL-p2-uSV"/>
+                        <outlet property="redView" destination="DW7-U4-UX1" id="sC0-Wf-XtR"/>
+                        <outlet property="startButton" destination="sOg-BG-DUs" id="HfX-eQ-Scl"/>
+                        <outlet property="yellowView" destination="eEz-Hq-26T" id="L44-4G-K7g"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
